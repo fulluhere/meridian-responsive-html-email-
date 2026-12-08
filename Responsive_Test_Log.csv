@@ -1,0 +1,7 @@
+Environment,Viewport_px,Check,Result,Evidence_or_notes
+Browser,375,"Layout, text, images, both links",NOT_TESTED,"Automated screenshot capture could not complete in this environment; verify manually in Chrome DevTools."
+Browser,600,"Layout, text, images, both links",NOT_TESTED,"Automated screenshot capture could not complete in this environment; verify manually in Chrome DevTools."
+Browser,1440,"Layout, text, images, both links",NOT_TESTED,"Automated screenshot capture could not complete in this environment; verify manually in Chrome DevTools."
+Gmail,,"Rendering if available",NOT_TESTED,"No Gmail test message was sent or inspected."
+Outlook,,"Rendering if available",NOT_TESTED,"No Outlook test message was sent or inspected."
+Apple Mail,,"Rendering if available",NOT_TESTED,"No Apple Mail test message was sent or inspected."

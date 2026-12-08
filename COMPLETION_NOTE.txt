@@ -1,0 +1,20 @@
+COMPLETION NOTE
+Project: Meridian Retail Works Responsive HTML Email
+Job ID: NMQZNVGsQ9L4inMGGz9Z
+
+Prepared:
+- newsletter.html using nested presentation tables and inline essential CSS
+- Supplied brand assets retained under ASSETS/
+- Both local CTA destination pages under CTA_PAGES/
+- README.md with local preview and production HTTPS replacement instructions
+- Responsive_Test_Log.csv
+
+Limitations / outstanding verification:
+- Browser screenshots at 375px, 600px and 1440px have not been captured in this environment; see Responsive_Test_Log.csv.
+- Gmail, Outlook and Apple Mail are NOT_TESTED.
+- Production HTTPS image and CTA URLs were not supplied; relative paths are retained for local preview.
+- No email was sent.
+
+Before production distribution, host the images and CTA destinations on approved HTTPS URLs, replace the relative paths, and test using the intended email delivery platform.
+
+GitHub repository URL: ADD YOUR REPOSITORY URL AFTER PUSHING.
