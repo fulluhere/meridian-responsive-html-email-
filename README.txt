@@ -1,1 +1,0 @@
-Add genuine browser screenshots here after opening newsletter.html in Chrome DevTools at viewport widths 375px, 600px and 1440px. The screenshots have not been generated in this environment; see Responsive_Test_Log.csv.
